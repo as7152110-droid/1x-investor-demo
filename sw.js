@@ -1,9 +1,9 @@
 const prefix = "phoenix-shell:" + self.registration.scope + ":";
-const name = prefix + "47db87b98fd15c7b";
+const name = prefix + "dcd7dfdd21522166";
 const fromScope = (file) => new URL(file, self.registration.scope).href;
 const index = fromScope("./index.html");
 const pages = [self.registration.scope, index, ...["demo.html","share.html","phoenix.html","1x.html","app.html"].map(fromScope)];
-const assets = ["./1x-icon-192.png","./1x-icon-512.png","./1x.html","./app.html","./assets/Scanner-kHT_PTxT.js","./assets/index-D9wxYUac.css","./assets/index-nsNT3M4Z.js","./demo.html","./index.html","./manifest.webmanifest","./phoenix.html","./share.html"].map(fromScope);
+const assets = ["./1x-icon-192.png","./1x-icon-512.png","./1x.html","./app.html","./assets/Scanner-CHQy_Dx4.js","./assets/index-D9wxYUac.css","./assets/index-Di6I5zXK.js","./demo.html","./index.html","./manifest.webmanifest","./phoenix.html","./share.html"].map(fromScope);
 self.addEventListener("install", (event) => {
   event.waitUntil(caches.open(name).then((cache) => cache.addAll(assets)));
 });
