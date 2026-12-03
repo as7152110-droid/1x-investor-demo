@@ -1,5 +1,5 @@
 const prefix = "phoenix-shell:" + self.registration.scope + ":";
-const name = prefix + "dcd7dfdd21522166";
+const name = prefix + "7651c50e8cdcb32b";
 const fromScope = (file) => new URL(file, self.registration.scope).href;
 const index = fromScope("./index.html");
 const pages = [self.registration.scope, index, ...["demo.html","share.html","phoenix.html","1x.html","app.html"].map(fromScope)];

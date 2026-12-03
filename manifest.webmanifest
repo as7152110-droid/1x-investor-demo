@@ -4,7 +4,7 @@
   "short_name": "1X",
   "description": "Публикуйте сообщения, делитесь ими по ссылке и читайте сохранённые материалы офлайн.",
   "lang": "ru",
-  "start_url": "./",
+  "start_url": "./app.html",
   "scope": "./",
   "display": "standalone",
   "background_color": "#081f38",
