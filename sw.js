@@ -1,11 +1,14 @@
 const prefix = "phoenix-shell:" + self.registration.scope + ":";
-const name = prefix + "3d99fb403df4e75f";
+const name = prefix + "75ffc52e127b70d4";
 const fromScope = (file) => new URL(file, self.registration.scope).href;
 const index = fromScope("./index.html");
 const pages = [self.registration.scope, index, ...["demo.html","share.html","phoenix.html","1x.html","app.html"].map(fromScope)];
-const assets = ["./1x-icon-192.png","./1x-icon-512.png","./1x.html","./app.html","./assets/Scanner-mEIW012-.js","./assets/index-CHcF2Vyk.js","./assets/index-D3WPqamK.css","./demo.html","./index.html","./manifest.webmanifest","./phoenix.html","./share.html"].map(fromScope);
+const assets = ["./1x-icon-192.png","./1x-icon-512.png","./1x.html","./app.html","./assets/Scanner-c95uSGwf.js","./assets/index-C-IG876X.css","./assets/index-qpFwrtil.js","./demo.html","./index.html","./manifest.webmanifest","./phoenix.html","./share.html"].map(fromScope);
 self.addEventListener("install", (event) => {
   event.waitUntil(caches.open(name).then((cache) => cache.addAll(assets)));
+});
+self.addEventListener("message", (event) => {
+  if (event.data === "activate-release") event.waitUntil(self.skipWaiting());
 });
 self.addEventListener("activate", (event) => {
   event.waitUntil(caches.keys().then((keys) => Promise.all(keys
